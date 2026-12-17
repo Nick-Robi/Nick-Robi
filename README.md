@@ -1,7 +1,7 @@
 # Nick-Robi
 
 Open-source MCP tools, multi-agent engineering templates, and 3D graphics pipelines across [Nick-Robi](https://github.com/Nick-Robi) and the **[
-obiral](https://github.com/robiral)** organization.
+Robiral](https://github.com/robiral)** organization.
 
 ## Organization — [Robira(l)]
 
