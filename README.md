@@ -3,15 +3,12 @@
 Open-source MCP tools, multi-agent engineering templates, and 3D graphics pipelines across [Nick-Robi](https://github.com/Nick-Robi) and the **[
 obiral](https://github.com/robiral)** organization.
 
-## Organization — [
-obiral](https://github.com/robiral)
+## Organization — [Robira(l)]
 
 More projects live under **[github.com/robiral](https://github.com/robiral)**:
 
-- [
-obiral/path-of-building-2-mcp](https://github.com/robiral/path-of-building-2-mcp) ([Wiki](https://github.com/robiral/path-of-building-2-mcp/wiki)) — Model Context Protocol server for Path of Building 2 (LuaJIT sandbox, MIT)
-- [
-obiral/path-of-building-mcp](https://github.com/robiral/path-of-building-mcp) ([Wiki](https://github.com/robiral/path-of-building-mcp/wiki)) — Model Context Protocol server for Path of Building (MIT)
+- [Robiral/path-of-building-2-mcp](https://github.com/robiral/path-of-building-2-mcp) ([Wiki](https://github.com/robiral/path-of-building-2-mcp/wiki)) — Model Context Protocol server for Path of Building 2 (LuaJIT sandbox, MIT)
+- [Robiral/path-of-building-mcp](https://github.com/robiral/path-of-building-mcp) ([Wiki](https://github.com/robiral/path-of-building-mcp/wiki)) — Model Context Protocol server for Path of Building (MIT)
 
 ## Personal Repositories
 
